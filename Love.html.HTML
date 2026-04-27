@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Do You Love Me?</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #ffe6f0;
+            margin-top: 100px;
+        }
+        h1 {
+            color: #d63384;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            margin: 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        button:hover {
+            transform: scale(1.1);
+        }
+        .yes {
+            background-color: #ff4da6;
+            color: white;
+        }
+        .no {
+            background-color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <h1>Do you love me?</h1>
+    <button class="yes" onclick="alert('Yay! I love you too! ❤️')">Yes</button>
+    <button class="no" onclick="askAgain()">No</button>
+
+    <script>
+        const messages = [
+            "Are you sure? 😘",
+            "Come on, you know the answer! 💖",
+            "I can't take no for an answer! 💌",
+            "Try again... I know you love me! 💕",
+            "Don't be shy, click yes! ❤️"
+        ];
+        let i = 0;
+
+        function askAgain() {
+            if (i < messages.length) {
+                alert(messages[i]);
+                i++;
+            } else {
+                alert("I knew it! You love me! 💖");
+                i = 0;
+            }
+        }
+    </script>
+</body>
+</html>
